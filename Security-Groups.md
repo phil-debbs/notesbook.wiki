@@ -12,3 +12,5 @@
 * They are outside the instances. If traffic is blocked the instance will not notice.
 * If your app is not accessible (timeout), then it's a SG issue.
 * "connection refused" error is not a SG issue. It's an app issue. It means the SG allowed the traffic, but the app was down or couldn't process.
+* All inbound traffic is BLOCKED by default
+* All outbound traffic is authorized by default
