@@ -8,3 +8,5 @@
 
 ### Note:
 * One SG can be attached to multiple instances and also One instance can have multiple SGs attached
+* Locked down to a region/VPC combination. ie. you will need to create SGs when different region or VPC.
+* They are outside the instances. If traffic is blocked the instance will not notice.
