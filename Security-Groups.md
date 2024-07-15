@@ -1,1 +1,6 @@
-They define only ALLOW rules
+### Security Groups are the fundamental of network security in AWS
+
+* They control how traffic is allowed INTO or OUT OF our EC2 instances. They allow you to control INBOUND and OUTBOUND traffic at the INSTANCE LEVEL. They apply to individual instances.
+* Security groups only contain ALLOW rules, ie it ONLY defines rules to ALLOWS INBOUND or OUTBOUND traffic. It does not define DENY rules.
+* They can be referenced by IP addresses or by other security groups. 
+* They act as "firewall" on EC2 instances
