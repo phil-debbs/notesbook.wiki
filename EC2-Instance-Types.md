@@ -6,4 +6,12 @@ Ideal for applications that use these resources in equal proportions such as web
 
 ### 2. Compute Optimized
 
-Ideal for compute bound applications that benefit from high performance processors
+Ideal for compute bound applications that benefit from high performance processors.
+well suited for 
+* batch processing workloads, 
+* media transcoding, 
+* high performance web servers, 
+* high performance computing (HPC), 
+* scientific modeling, 
+* dedicated gaming servers and ad server engines, 
+* machine learning inference
