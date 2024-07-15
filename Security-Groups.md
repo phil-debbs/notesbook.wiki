@@ -5,4 +5,6 @@
 * They can be referenced by IP addresses or by other security groups. 
 * They act as "firewall" on EC2 instances
 * They regulate access to ports and range of IP addresses
-* 
+
+### Note:
+* One SG can be attached to multiple instances and also One instance can have multiple SGs attached
