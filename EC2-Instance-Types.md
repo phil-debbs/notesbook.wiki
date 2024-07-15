@@ -1,2 +1,2 @@
-# # General Purpose Instance Types
+# General Purpose Instance Types
 Balance between: Compute, Memory and Networking
