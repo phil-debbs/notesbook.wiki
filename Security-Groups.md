@@ -4,3 +4,5 @@
 * Security groups only contain ALLOW rules, ie it ONLY defines rules to ALLOWS INBOUND or OUTBOUND traffic. It does not define DENY rules.
 * They can be referenced by IP addresses or by other security groups. 
 * They act as "firewall" on EC2 instances
+* They regulate access to ports and range of IP addresses
+* 
