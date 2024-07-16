@@ -9,3 +9,11 @@
 
 * A backup of your EBS at a point in time.
 * Not necessary to detach volume to do snapshot, but recommended.
+* Can be copied across AZs or Regions and then restored in that AZ or region.
+* NOTE: you must copy to the destination AZ or region first, before you can restore!
+
+### Snapshot Features
+
+* EBS Snapshot Archive
+> Move to an archive tier
+> Takes within 24 to 72 hrs to restore from archive
