@@ -4,3 +4,8 @@
 * They are bound to a specific AZ
 * Think of it as a network USB stick or drive
 * You cannot delete an EBS while it is attached to an instance, unless you detach.
+
+### EBS Snapshots
+
+* A backup of your EBS at a point in time.
+* Not necessary to detach volume to do snapshot, but recommended.
