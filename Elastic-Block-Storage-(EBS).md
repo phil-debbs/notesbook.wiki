@@ -14,6 +14,10 @@
 
 ### Snapshot Features
 
-* EBS Snapshot Archive
-> Move to an archive tier
-> Takes within 24 to 72 hrs to restore from archive
+1. EBS Snapshot Archive
+ * Move to an archive tier
+ * Takes within 24 to 72 hrs to restore from archive
+2. Recycle Bin for Snapshot
+ * Setup rules to retain snapshots (1 day to 1 year) for recovery in case of accidental deletion
+3. Fast Snapshot Restore (FSR)
+ * Force full initialization of snapshot to have no latency on first use. 
