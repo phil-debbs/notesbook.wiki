@@ -15,3 +15,9 @@
 * It costs less to setup your own load balancer but it will be a lot more effort on your end
 * It is integrated with many AWS offerings/Services
 ** EC2, EC2 Auto scaling groups, CloudWatch, Route 53, AWS WAF, AWS Global Accelerator
+
+### AWS has 4 types of managed load balancers
+* Classic load balancers (CLB) - deprecated 
+* Application load balancers (ALB) - http, https, websocket
+* Network load balancers (NLB) - TCP, TLS, UDP
+* Gateway load balancers (GWLB) - operates at layer 3 (Network layer) - IP protocol
