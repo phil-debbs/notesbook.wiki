@@ -8,3 +8,10 @@
 * Enforce stickness with cookies
 * High availability across zones
 * Separate public traffic from private traffic
+
+
+### Elastic Load Balancer
+* An ELB is a managed load balancer
+* It costs less to setup your own load balancer but it will be a lot more effort on your end
+* It is integrated with many AWS offerings/Services
+** EC2, EC2 Auto scaling groups, CloudWatch, Route 53, AWS WAF, AWS Global Accelerator
