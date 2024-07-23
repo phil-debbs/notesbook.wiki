@@ -1,0 +1,2 @@
+### SSL (Secure Socket Layer) / TLS (Transport Layer Security) - newer version of SSL
+* An SSL Cert allows traffic between your clients and your load balancer to be encrypted in transit (in-flight encryption)
