@@ -4,6 +4,6 @@
 * Combines Transparent Network Gateway (single entry/exit for all traffic) and Load Balancer (distributes traffic to targets)
 * Uses the GENEVE protocol on port 6081
 
-### Target Groups
+### GLB Target Groups
 * EC2 instances
 * IP Addresses - must be private IPs
