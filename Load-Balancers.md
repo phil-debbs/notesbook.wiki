@@ -31,7 +31,7 @@
 * A listener is a process that checks for connection requests, using the protocol and port that you configure. Before you can use ALB, you must define at least one listener. It listens for connection requests from clients.
 * Rules defined for the listeners determine how the load balancer will route requests to the targets that you register, such as EC2 instances.
 * Every Rule has a default action, or default rule. It cannot be deleted and is always performed last. You can define additional rules which can consists of a priority, one or more conditions, and one or more actions. NOTE: that default rules can't have conditions because if none of the conditions in the custom rules are not met, then the action for the default rule is performed.
-* The action with the lowest priority is performed first.
+* The action with the lowest priority is performed first. Each rule must include exactly one of the following actions: forward, redirect, or fixed-response, and it must be the last action to be performed.
 
 
 * Rules determine where traffic is directed to by the load balancer. 
