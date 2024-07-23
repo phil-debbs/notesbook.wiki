@@ -13,3 +13,7 @@ IMPORTANT NOTE
 * EC2 instances
 * IP Addresses- must be private IPs
 * ALB
+
+### Note
+* Health check for NLB supports 3 different protocols: TCP, HTTP, and HTTPS 
+* This is unlike the ALB which supports only HTTP and HTTPS protocols
