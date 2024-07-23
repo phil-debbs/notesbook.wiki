@@ -24,3 +24,4 @@
 
 *NOTE
 * Only works for ALB and NLB (i.e newer generations of load balancers), CloudFront
+* Doesn't work with Classic load balancers
