@@ -21,3 +21,8 @@
 * Application load balancers (ALB) - http, https, websocket
 * Network load balancers (NLB) - TCP, TLS, UDP
 * Gateway load balancers (GWLB) - operates at layer 3 (Network layer) - IP protocol
+
+### Load Balancers, Security Groups and EC2 Instances
+* By default, if an EC2 instance has a public IP and you allow security group for http, then if tit is part of a target group on a load balancer, it can be accessed through the DNS of the load balancer as well as the public IP of the EC2 instance.
+* However, can edit the security group inbound rules for the http to allow only traffic from the security group of the load balancer.
+* This ensures that the EC2 instance can only be publicly accessed through the load balancer.
