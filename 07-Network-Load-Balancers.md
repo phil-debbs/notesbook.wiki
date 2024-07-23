@@ -8,3 +8,8 @@ Allows
 
 IMPORTANT NOTE
 * NLB has ONE static IP per AZ, and supports assigning Elastic IP (helpful for whitelisting specific IPs)
+
+### NLB Target groups
+* EC2 instances
+* IP Addresses- must be private IPs
+* ALB
