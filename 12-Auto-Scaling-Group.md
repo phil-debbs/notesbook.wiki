@@ -28,3 +28,6 @@
 ## Scaling Cooldowns
 * After a scaling activity happens, you are in the cooldown period (default 300 seconds)
 * During this period, the ASG will not launch or terminate additional instances ( to allow for metrics to stabilize)
+
+## Instance Refresh
+* Goal is to update launch template and then re-create all EC2 instances
