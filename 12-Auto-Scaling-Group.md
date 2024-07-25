@@ -17,3 +17,10 @@
 
 ## Predictive scaling
 * Continuosusly forecast load and schedule scaling ahead
+
+
+## Metrics to scale on
+* **CPUUtilization**: Average CPU
+* **RequestCountPerTarget**: To make sure the number of requests per EC2 instances is stable
+* **Average Network In/Out**: If your application is network bound
+* **Any custom metric**: (that you push using CloudWatch)
