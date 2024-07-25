@@ -24,3 +24,7 @@
 * **RequestCountPerTarget**: To make sure the number of requests per EC2 instances is stable
 * **Average Network In/Out**: If your application is network bound
 * **Any custom metric**: (that you push using CloudWatch)
+
+## Scaling Cooldowns
+* After a scaling activity happens, you are in the cooldown period (default 300 seconds)
+* During this period, the ASG will not launch or terminate additional instances ( to allow for metrics to stabilize)
